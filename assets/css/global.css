@@ -64,6 +64,14 @@ h1, h2, h3, h4, h5, h6,
     max-height: 120px;
 }
 
+.research-preview {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+}
+
 .abstract-body {
     min-height: 100px;
 }

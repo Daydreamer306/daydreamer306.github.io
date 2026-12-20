@@ -1,58 +1,64 @@
-primary_name: "Your Name"
-secondary_name: ""
-navbar_name: "Your Name"
+primary_name: Shunyu Yao
+navbar_name: Shunyu Yao
 
 positions:
-- name: Title or Position
-- name: Affiliation Name
-  logo: /assets/images/badges/MIT_Social_circle.png  # Logo is optional
+- name: Zhejiang University · ACEE
+- name: Undergraduate Researcher · IVLab
 
-
-email: "your@email.com"
-# cv_link: link-to-your-cv-file
-gscholar: xFmQpf4AAAAJ  # This is an example, replace it with your own Google Scholar ID
-github: your_github_id
-twitter: your_twitter_id  # Do not include the '@' symbol
-# linkedin: your-linked-in-id
-# orcid: 0000-0000-0000-0000
+email: yaoshunyu306@gmail.com
+cv_link: /assets/files/Shunyu-Yao-CV.pdf
+github: Daydreamer306
+gscholar: X2_uOrkAAAAJ
+linkedin: shunyu-yao-229291455
+orcid: "0009-0001-3470-6189"
 
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    A <a href="https://en.wikipedia.org/wiki/Bicolor_cat" target="_blank">bicolor cat</a> is a cat with white fur combined with fur of some other colour, for example solid black, tabby, or colourpointed.
+    I am a junior majoring in Information Engineering at Zhejiang University and a member of the
+    Advanced Honor Class of Engineering Education (ACEE). I am an undergraduate researcher at the
+    <a href="https://ivlab.net/index.htm">Image &amp; Vision Laboratory (IVLab)</a>,
+    working in <a href="https://person.zju.edu.cn/en/shenhl/0.html">Prof. Hui-Liang Shen</a>’s group
+    under the guidance of <a href="https://ivlab.net/caosy16.html">Si-Yuan Cao</a>.
   </p>
   <p>
-    There are various patterns of a bicolour cat. These range from the Van-patterned (colour on the crown of the head 
-    and the tail only) to a solid colour with a throat locket or medallion. Bicolour coats are found in many cat breeds, 
-    as well as being common in domestic longhair and domestic shorthair cats.
+    My research sits at the intersection of <strong>computer vision, multimodal learning, and embodied AI</strong>.
+    I am broadly interested in how intelligent agents perceive and model complex physical environments,
+    align multimodal representations, and make closed-loop decisions through reinforcement learning and
+    post-training. My recent work spans active visual perception, closed-loop embodied simulation,
+    and cross-modal sensor alignment.
+  </p>
+  <p class="mb-0">
+    I am actively seeking research internship opportunities for 2027 and plan to pursue a Ph.D. starting
+    in Fall 2028. Feel free to reach out!
   </p>
 
-portrait_url: /assets/images/photos/portrait.jpg
-portrait_caption: >-
-  Photo by Manja Vitolic on Unsplash (this caption is optional, comment it out to disable).
+portrait_url: /assets/images/photos/shunyu-yao.webp
 
-education:
-- name: Massachusetts Institute of Technology
-  logo: /assets/images/badges/MIT_Social_circle.png
-  position: >- 
-    Department of Electrical Engineering and Computer Science <br/>
-    Ph.D. Student
-  date: Sep. 2024 - present
-- name: Peking University
-  logo: /assets/images/badges/PKU_red.png
-  position: B.S. in Computer Science
-  date: Sep. 2019 - Jul. 2021
-
-# experience:
-# - name: Peking University
-#   logo: /assets/images/badges/PKU_red.png
-#   position: Research Intern
-#   date: Sep. 2019 - Jul. 2021
+experience:
+- name: Image & Vision Laboratory (IVLab), Zhejiang University
+  url: https://ivlab.net/index.htm
+  position: Undergraduate Researcher
+  date: Dec 2025–present
+  detail: >-
+    I work on active cross-view geo-localization, vision-language grounding, and reinforcement learning
+    for closed-loop embodied decision-making.
+    My primary research mentor in <a href="https://person.zju.edu.cn/en/shenhl/0.html">Prof. Hui-Liang Shen</a>’s
+    group is <a href="https://ivlab.net/caosy16.html">Si-Yuan Cao</a>, an Assistant Researcher at Zhejiang University.
+- name: National Student Research Training Program (SRTP), Zhejiang University
+  position: Undergraduate Research Lead
+  date: Mar 2026–present
+  detail: >-
+    I lead research on multimodal wearable sensing for cross-protocol motor function assessment
+    under the supervision of <a href="https://person.zju.edu.cn/panyun/746199.html">Prof. Yun Pan</a>,
+    Director of the Institute of Intelligent Systems and Chips.
 
 awards:
-- name: Award Name 2
-  date: 2024
-- name: Award Name 1 
-  date: 2021
-- name: A quick brown fox jumps over the lazy dog and runs away award
-  date: 2021
+- name: National Scholarship, two-time recipient
+  date: 2024–25, 2025–26
+- name: First Prize, National Biomedical Engineering Innovation Design Competition for College Students
+  date: 2026
+- name: National First Prize, Chinese Mathematics Competitions (Non-Mathematics, Category A)
+  date: 2025
+- name: National 13th Place (Challenge Award), SUPCON Cup Industrial AI Innovation Challenge
+  date: 2025

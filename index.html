@@ -1,39 +1,67 @@
 ---
 layout: default
-title : Homepage
+title: Homepage
 navbar_title: Home
 ---
 
 <div class="row">
-    <div class="col-lg-3 col-md-4">
+    <aside class="col-lg-3 col-md-4" aria-label="Profile">
         {% include widgets/profile_card_mini.html %}
-    </div>
+    </aside>
     <div class="col-lg-9 col-md-8">
 
         {% include widgets/profile_card_bio_only.html %}
 
-        <!-- Debugging widgets -->
-        {% include widgets/debug_repo_name.html %}
-        {% include widgets/debug_url.html %}
+        {% if site.data.display.homepage.show_selected_publications %}
+            {% assign pubs = site.publications | sort: "date" | reverse | where: "selected", true %}
+            {% include widgets/publication_card.html publications=pubs title='Selected Publication' %}
+        {% endif %}
+
+        <section class="my-3 bg-white shadow-sm rounded-xl" aria-labelledby="research-title">
+            <h2 class="h5 border-bottom border-gray px-4 py-3 mb-0" id="research-title">Ongoing Research</h2>
+            <article class="row no-gutters border-bottom border-gray">
+                <figure class="col-md-4 mb-0 pt-3 px-4 p-md-3 pl-xl-4">
+                    <picture>
+                        <source media="(prefers-reduced-motion: reduce)"
+                                srcset="{{ '/assets/research/vlamopt-poster.webp' | relative_url }}">
+                        <img src="{{ '/assets/research/vlamopt-demo.gif' | relative_url }}"
+                             alt="VLAMoPT selects a new view, updates the target location on the map, and stops."
+                             class="research-preview rounded-sm" width="640" height="360" loading="lazy">
+                    </picture>
+                    <figcaption class="small text-muted mt-1">Closed-loop simulation</figcaption>
+                </figure>
+                <div class="col-md-8 py-3 px-4 pr-md-3 pr-xl-4 pl-md-0">
+                    <h3 class="h6 mb-1">VLAMoPT · Closed-Loop UAV Geo-Localization</h3>
+                    <p class="text-muted mb-0">
+                        Extends active geo-localization to a closed-loop 3D flight simulator
+                        in Unreal Engine and AirSim. The agent integrates vision-language grounding,
+                        pose-aware fusion of bird’s-eye-view uncertainty maps, and RL-based waypoint
+                        selection (Think-GRPO) for autonomous exploration and early stopping.
+                    </p>
+                </div>
+            </article>
+            <article class="row no-gutters">
+                <figure class="col-md-4 mb-0 pt-3 px-4 p-md-3 pl-xl-4">
+                    <a href="{{ '/assets/research/srtp-input-overview.webp' | relative_url }}" target="_blank"
+                       rel="noopener" aria-label="Open the motor assessment architecture diagram">
+                        <img src="{{ '/assets/research/srtp-input-overview.webp' | relative_url }}"
+                             alt="Motor assessment architecture. IMU data and action descriptions are aligned in a joint semantic space. Motion-specific features feed a score predictor and a protocol discriminator."
+                             class="research-preview rounded-sm border" width="2036" height="834" loading="lazy">
+                    </a>
+                </figure>
+                <div class="col-md-8 py-3 px-4 pr-md-3 pr-xl-4 pl-md-0">
+                    <h3 class="h6 mb-1">Cross-Protocol Multimodal Motor Assessment</h3>
+                    <p class="text-muted mb-0">
+                        Aligns wearable IMU time series with action descriptions and clinical scoring
+                        rubrics through multimodal representation learning. The goal is to assess
+                        movement consistently across heterogeneous evaluation protocols.
+                    </p>
+                </div>
+            </article>
+        </section>
 
         {% if site.data.display.homepage.show_experience %}
             {% include widgets/experience_card.html %}
-        {% endif %}
-
-        {% if site.data.display.homepage.show_news %}
-        {% assign count_news = site.news | size %}
-        {% if count_news > 0 %}
-        {% include widgets/news_card.html limit=site.data.display.homepage.num_news %}
-        {% endif %}
-        {% endif %}
-
-        {% if site.data.display.homepage.show_selected_publications %}
-        {% assign pubs = site.publications | sort: "date" | reverse | where: "selected", true %}
-        {%
-        include widgets/publication_card.html
-        publications=pubs
-        title='<i class="fas fa-star"></i> Selected Publications'
-        %}
         {% endif %}
     </div>
 </div>

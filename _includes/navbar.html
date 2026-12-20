@@ -1,6 +1,14 @@
 <nav class="navbar navbar-expand-sm navbar-light fixed-top mb-5 shadow-sm">
     <div class="{% if page.container_class %}{{ page.container_class }}{% else %}container-lg{% endif %}">
-        <a class="navbar-brand"><strong>{{site.data.profile.navbar_name}}</strong></a>
+        <a class="navbar-brand" href="{{ '/' | relative_url }}"><strong>{{site.data.profile.navbar_name}}</strong></a>
+        {% if site.data.navigation.pages.size == 1 %}
+        {% assign item = site.data.navigation.pages | first %}
+        <ul class="navbar-nav ml-auto">
+            <li class="nav-item active">
+                <a class="nav-link" href="{{ item.url | relative_url }}" aria-current="page">{{ item.name }}</a>
+            </li>
+        </ul>
+        {% else %}
         <button class="navbar-toggler" style="font-size: 1em; padding: 0.5em;" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
             <i class="fas fa-map"></i> Menu
         </button>
@@ -14,5 +22,6 @@
                 {% endfor %}
             </ul>
         </div>
+        {% endif %}
     </div>
 </nav>
