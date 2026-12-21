@@ -15,11 +15,12 @@ orcid: "0009-0001-3470-6189"
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    I am a junior majoring in Information Engineering at Zhejiang University (ZJU) and a member of the
-    Advanced Honor Class of Engineering Education (ACEE). I am an undergraduate researcher at the
+    I am a junior majoring in Information Engineering at Zhejiang University, enrolled in the
+    <strong>Chu Kochen Honors College</strong> (Advanced Honor Class of Engineering Education, ACEE).
+    I am an undergraduate researcher at the
     <a href="https://ivlab.net/index.htm">Image &amp; Vision Laboratory (IVLab)</a>,
     working in <a href="https://person.zju.edu.cn/en/shenhl/0.html">Prof. Hui-Liang Shen</a>’s group
-    under the guidance of <a href="https://ivlab.net/caosy16.html">Si-Yuan Cao</a>.
+    under the guidance of <a href="https://ivlab.net/caosy16.html">Dr. Si-Yuan Cao</a>.
   </p>
   <p>
     My research sits at the intersection of <strong>computer vision, multimodal learning, and embodied AI</strong>.
@@ -41,10 +42,9 @@ experience:
   position: Undergraduate Researcher
   date: Dec 2025–present
   detail: >-
+    Under the guidance of <a href="https://ivlab.net/caosy16.html">Dr. Si-Yuan Cao</a>,
     I work on active cross-view geo-localization, vision-language grounding, and reinforcement learning
     for closed-loop embodied decision-making.
-    My primary research mentor in <a href="https://person.zju.edu.cn/en/shenhl/0.html">Prof. Hui-Liang Shen</a>’s
-    group is <a href="https://ivlab.net/caosy16.html">Si-Yuan Cao</a>, an Assistant Researcher at Zhejiang University.
 - name: National Student Research Training Program (SRTP), Zhejiang University
   position: Undergraduate Research Lead
   date: Mar 2026–present
@@ -54,11 +54,11 @@ experience:
     Director of the Institute of Intelligent Systems and Chips.
 
 awards:
-- name: National Scholarship, two-time recipient
+- name: National Scholarship, two-time recipient (China’s highest national scholarship for undergraduates)
   date: 2024–25, 2025–26
 - name: First Prize, National Biomedical Engineering Innovation Design Competition for College Students
   date: 2026
-- name: National First Prize, Chinese Mathematics Competitions (Non-Mathematics, Category A)
+- name: National First Prize, Chinese Mathematics Competition (Non-Mathematics, Category A)
   date: 2025
 - name: National 13th Place (Challenge Award), SUPCON Cup Industrial AI Innovation Challenge
   date: 2025

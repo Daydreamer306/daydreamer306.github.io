@@ -7,9 +7,9 @@ pub_last: '<span class="badge badge-pill badge-publication badge-success">Accept
 abstract: >-
   <strong>ActiveMoPT</strong> combines prompt-preserving multi-view attention with cost-aware GRPO
   to select new viewpoints and decide when to stop. Compared with passive MoPT, it improves Acc@0.50 by
-  <strong>4.2 percentage points</strong> on MoP-UAV (point, box, and language prompts) and
-  <strong>5.5 points</strong> zero-shot on ActiveGeo-858 (point and box prompts).
-  On MoP-UAV it averages <strong>1.45 query views</strong>, 23% fewer than the SFT-only policy.
+  <strong>4.2 percentage points</strong> on MoP-UAV (43.6% to 47.8% with point, box, and language prompts)
+  and <strong>5.5 percentage points</strong> zero-shot on ActiveGeo-858 (42.1% to 47.6% with point and box prompts).
+  On MoP-UAV, it averages <strong>1.45 query views</strong>, 23.1% fewer than the SFT-only policy.
 # Cover: cropped from Fig. 1b of the linked paper (CC BY 4.0).
 cover: /assets/images/covers/activegeo.webp
 cover_alt: Overview of ActiveMoPT. The agent selects new viewpoints and stops once the target is localized.
