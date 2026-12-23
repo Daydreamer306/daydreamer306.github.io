@@ -25,4 +25,6 @@ authors:
 links:
   arXiv: https://arxiv.org/abs/2609.19662
   PDF: https://arxiv.org/pdf/2609.19662
+  Code: https://github.com/Temperature-ai/ActiveMoPT
+  Dataset: https://drive.google.com/drive/folders/1BGt-wQPR_OsY0eUjCqDDrU5_-OTbqI4L?usp=sharing
 ---
